@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anirudh Kaushik — AI & Full‑Stack Developer</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700;800;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div class="pre" id="pre">
+  <div class="pre-inner">
+    <div class="pre-label">OPENING UP THE WORK</div>
+    <div class="pre-num" id="preNum">0</div>
+    <div class="pre-pills" id="prePills">
+      <span class="ppill p1">Anirudh Kaushik</span>
+      <span class="ppill p2">AI & Machine Learning</span>
+      <span class="ppill p3">Full‑Stack Development</span>
+      <span class="ppill p4">Microsoft Azure</span>
+      <span class="ppill p5">C++ & DSA</span>
+      <span class="ppill p6">Web Accessibility</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SITE WRAPPER ===== -->
+<div class="site" id="site" style="opacity:0">
+
+  <!-- ===== HEADER ===== -->
+  <header class="hdr" id="hdr">
+    <button class="hdr-menu" id="menuBtn">
+      <span class="hlines"><span></span><span></span></span>
+      MENU
+    </button>
+    <div class="hdr-right">
+      <div class="hdr-time" id="hdrTime">
+        <span class="dot-green"></span>
+        Local time · <span id="tTime">00:00</span> · <span id="tDate">Jan 01</span>
+      </div>
+      <!-- Pull‑cord dark mode toggle -->
+      <div class="cord-wrap" id="cordWrap">
+        <div class="cord-rope" id="cordRope">
+          <div class="cord-knot" id="cordKnot"></div>
+          <div class="cord-line"></div>
+          <div class="cord-tassel" id="cordTassel">
+            <div class="tassel-wood"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== FULLSCREEN NAV ===== -->
+  <div class="fnav" id="fnav">
+    <div class="fnav-bg"></div>
+    <nav class="fnav-list">
+      <a href="#hero"    class="fnav-item" data-n="01" onclick="closeNav()">Home</a>
+      <a href="#work"    class="fnav-item" data-n="02" onclick="closeNav()">My Work</a>
+      <a href="#skills"  class="fnav-item" data-n="03" onclick="closeNav()">Skills</a>
+      <a href="#story"   class="fnav-item" data-n="04" onclick="closeNav()">My Story</a>
+      <a href="#contact" class="fnav-item" data-n="05" onclick="closeNav()">Contact</a>
+    </nav>
+    <div class="fnav-foot">
+      <div class="fnav-status"><span class="dot-green"></span> Available for opportunities · Ghaziabad / Solan, India</div>
+      <a href="mailto:anirudh710b@gmail.com" class="fnav-contact-btn">Contact</a>
+      <button class="fnav-close" onclick="closeNav()"><i class="fa-solid fa-xmark"></i> Close</button>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-status"><span class="dot-green"></span> Computer Science Undergraduate · Shoolini University</div>
+      <div class="hero-body">
+        <div class="hero-left">
+          <h1 class="hero-h1">
+            <span class="hero-hi">Hi, I'm</span>
+            <span class="hero-name">Anirudh<span class="green-dot">.</span></span>
+          </h1>
+          <div class="rolo-wrap">
+            <span class="rolo-iam">I am a</span>
+            <div class="rolo-card" id="roloCard">
+              <div class="rolo-face" id="roloFace">AI &amp; Full‑Stack Developer</div>
+              <span class="rolo-idx" id="roloIdx">(01/05)</span>
+            </div>
+          </div>
+          <div class="hero-btns">
+            <a href="mailto:anirudh710b@gmail.com" class="btn-hire">
+              Hire me <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+            </a>
+            <a href="#work" class="btn-ghost">See my work</a>
+          </div>
+          <p class="hero-meta">
+            Available for opportunities&ensp;·&ensp;Ghaziabad / Solan, India&ensp;·&ensp;Scroll to explore
+          </p>
+        </div>
+        <div class="hero-right">
+          <div class="portrait-wrap">
+            <img src="assets/profile.jpg" alt="Anirudh Kaushik" class="portrait-img"/>
+            <button class="ability-pill">
+              <i class="fa-solid fa-star"></i> 8.62 CGPA · AZ‑900 Certified
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK / DOORS ===== -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="work-hdr">
+        <span class="label">// Featured Projects</span>
+        <h2 class="sec-h2">Magic happens<br>behind the doors<span class="green-dot">.</span></h2>
+        <p class="work-sub">Hover any door to explore the project.</p>
+      </div>
+      <div class="doors">
+
+        <div class="door" data-col="navy">
+          <div class="door-front"><div class="door-plate">ML WEATHER DASHBOARD</div><div class="door-num">01</div></div>
+          <div class="door-back">
+            <span class="door-tag">Python · ML · HTML/CSS/JS</span>
+            <h3>ML‑Powered Weather Dashboard</h3>
+            <p>Full‑stack app integrating a responsive frontend with a Python ML backend to process, predict, and visualize weather metrics in real time.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Machine learning predictions</li>
+              <li><i class="fa-solid fa-check"></i> Data visualization</li>
+              <li><i class="fa-solid fa-check"></i> Python backend integration</li>
+            </ul>
+            <a href="https://github.com/anirudh710b-hash/Weather-Dashboard" target="_blank" class="door-gh">GitHub <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="door" data-col="plum">
+          <div class="door-front"><div class="door-plate">HOUSE PRICE PREDICTION</div><div class="door-num">02</div></div>
+          <div class="door-back">
+            <span class="door-tag">Python · ML · Data Science</span>
+            <h3>House Price Prediction</h3>
+            <p>ML model predicting house prices using feature engineering, regression algorithms, and statistical analysis pipelines.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Statistical analysis</li>
+              <li><i class="fa-solid fa-check"></i> Feature engineering</li>
+              <li><i class="fa-solid fa-check"></i> Regression models</li>
+            </ul>
+            <a href="https://github.com/anirudh710b-hash/House-price" target="_blank" class="door-gh">GitHub <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="door" data-col="sage">
+          <div class="door-front"><div class="door-plate">E‑COMMERCE CAPSTONE</div><div class="door-num">03</div></div>
+          <div class="door-back">
+            <span class="door-tag">HTML5 · CSS3 · JavaScript</span>
+            <h3>E‑Commerce Capstone</h3>
+            <p>Comprehensive e‑commerce web application featuring product catalog, shopping cart, and responsive design across all device breakpoints.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Shopping cart & catalog</li>
+              <li><i class="fa-solid fa-check"></i> Responsive layout</li>
+              <li><i class="fa-solid fa-check"></i> Multi‑page architecture</li>
+            </ul>
+            <a href="https://github.com/anirudh710b-hash/ecommerce-capstone" target="_blank" class="door-gh">GitHub <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="door" data-col="terra">
+          <div class="door-front"><div class="door-plate">JS STATE MANAGEMENT</div><div class="door-num">04</div></div>
+          <div class="door-back">
+            <span class="door-tag">JavaScript · Logic · Patterns</span>
+            <h3>JS Logic & State Management</h3>
+            <p>Advanced JavaScript solutions demonstrating logic patterns, state management architectures, and scalable front‑end design principles.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> State patterns</li>
+              <li><i class="fa-solid fa-check"></i> Clean architecture</li>
+              <li><i class="fa-solid fa-check"></i> Scalable design</li>
+            </ul>
+            <a href="https://github.com/anirudh710b-hash/JavaScript-Logic-State-Management" target="_blank" class="door-gh">GitHub <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="door" data-col="navy">
+          <div class="door-front"><div class="door-plate">CSS3 RESPONSIVE ARCH</div><div class="door-num">05</div></div>
+          <div class="door-back">
+            <span class="door-tag">CSS3 · Flexbox · Grid</span>
+            <h3>Advanced CSS3 Responsive Architecture</h3>
+            <p>Modern CSS3 layouts using Flexbox, Grid, media queries, and fluid typography following a mobile‑first architecture approach.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Mobile‑first approach</li>
+              <li><i class="fa-solid fa-check"></i> CSS Grid & Flexbox</li>
+              <li><i class="fa-solid fa-check"></i> Fluid typography</li>
+            </ul>
+            <a href="https://github.com/anirudh710b-hash/Advanced-CSS3-Responsive-Architecture" target="_blank" class="door-gh">GitHub <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="door" data-col="sage">
+          <div class="door-front"><div class="door-plate">HTML5 ACCESSIBILITY</div><div class="door-num">06</div></div>
+          <div class="door-back">
+            <span class="door-tag">Semantic HTML5 · WCAG · CI/CD</span>
+            <h3>HTML5 Semantic & Accessibility</h3>
+            <p>Multi‑page website adhering strictly to semantic HTML5 standards and WCAG best practices with CI/CD via GitHub Pages and Netlify.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> WCAG compliant</li>
+              <li><i class="fa-solid fa-check"></i> Semantic HTML5</li>
+              <li><i class="fa-solid fa-check"></i> GitHub Pages & Netlify</li>
+            </ul>
+            <a href="https://github.com/anirudh710b-hash/HTML5-Semantic-Structure-Accessibility-" target="_blank" class="door-gh">GitHub <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="door" data-col="plum">
+          <div class="door-front"><div class="door-plate">GIT MERGE GUIDE</div><div class="door-num">07</div></div>
+          <div class="door-back">
+            <span class="door-tag">Git · CLI · Documentation</span>
+            <h3>Git Version Control & Merge Guide</h3>
+            <p>Structured technical documentation covering Git architectures, branching strategies, merge & rebase workflows, and CLI best practices.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Branching strategies</li>
+              <li><i class="fa-solid fa-check"></i> Merge & rebase</li>
+              <li><i class="fa-solid fa-check"></i> CLI reference</li>
+            </ul>
+            <a href="https://github.com/anirudh710b-hash/merge-" target="_blank" class="door-gh">GitHub <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <span class="label">// Tech Stack</span>
+      <h2 class="sec-h2">Tools &amp; Technologies<span class="green-dot">.</span></h2>
+      <div class="marquee-outer">
+        <div class="marquee-track">
+          <span><i class="fa-brands fa-python"></i> Python</span>
+          <span>C++</span>
+          <span><i class="fa-brands fa-js"></i> JavaScript</span>
+          <span><i class="fa-brands fa-html5"></i> HTML5</span>
+          <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+          <span><i class="fa-brands fa-microsoft"></i> Microsoft Azure</span>
+          <span>Machine Learning</span>
+          <span><i class="fa-brands fa-git-alt"></i> Git</span>
+          <span>Neovim (LazyVim)</span>
+          <span>PowerShell</span>
+          <span>Netlify</span>
+          <span>GitHub Pages</span>
+          <span>Azure AI Vision</span>
+          <span>Statistical Analysis</span>
+          <span><i class="fa-brands fa-python"></i> Python</span>
+          <span>C++</span>
+          <span><i class="fa-brands fa-js"></i> JavaScript</span>
+          <span><i class="fa-brands fa-html5"></i> HTML5</span>
+          <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+          <span><i class="fa-brands fa-microsoft"></i> Microsoft Azure</span>
+          <span>Machine Learning</span>
+          <span><i class="fa-brands fa-git-alt"></i> Git</span>
+          <span>Neovim (LazyVim)</span>
+          <span>PowerShell</span>
+          <span>Netlify</span>
+          <span>GitHub Pages</span>
+          <span>Azure AI Vision</span>
+          <span>Statistical Analysis</span>
+        </div>
+      </div>
+      <div class="skill-grid">
+        <div class="sk-card"><div class="sk-num">01</div><h3>Languages</h3><p>C++, Python, JavaScript, HTML5, CSS3</p></div>
+        <div class="sk-card"><div class="sk-num">02</div><h3>AI & Data Science</h3><p>Machine Learning, Statistical Analysis, Hypothesis Testing, Data Preprocessing, Python ML Integration</p></div>
+        <div class="sk-card"><div class="sk-num">03</div><h3>Web & Deployment</h3><p>Semantic HTML5, Web Accessibility (WCAG), Responsive CSS, Git, GitHub, GitHub Pages, Netlify</p></div>
+        <div class="sk-card"><div class="sk-num">04</div><h3>Cloud & Tools</h3><p>Microsoft Azure (AZ‑900), Azure AI Vision, Azure AI Foundry, Neovim, PowerShell, CLI Workflows</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MY STORY ===== -->
+  <section class="story" id="story">
+    <div class="container story-wrap">
+      <div class="story-left">
+        <span class="label">// My Story</span>
+        <h2 class="sec-h2">Let's go back<br>in time<span class="green-dot">.</span></h2>
+        <div class="dial">
+          <div class="dial-ring">
+            <svg class="dial-svg" viewBox="0 0 160 160">
+              <circle cx="80" cy="80" r="72" stroke-width="1" fill="none" class="dial-circle"/>
+              <circle cx="80" cy="80" r="58" stroke-width="0.5" fill="none" class="dial-circle"/>
+              <line x1="80" y1="8" x2="80" y2="22" class="dial-tick"/>
+              <line x1="152" y1="80" x2="138" y2="80" class="dial-tick"/>
+              <line x1="80" y1="152" x2="80" y2="138" class="dial-tick"/>
+              <line x1="8" y1="80" x2="22" y2="80" class="dial-tick"/>
+            </svg>
+            <div class="dial-year" id="dialYear">2025</div>
+          </div>
+          <div class="dial-ctr" id="dialCtr">01 / 03</div>
+        </div>
+      </div>
+      <div class="story-right">
+        <div class="tl-line"></div>
+        <div class="tl-entry" data-year="2025" data-idx="1">
+          <div class="tl-dot"></div>
+          <div class="tl-period">2025 — 2029</div>
+          <div class="tl-card">
+            <div class="tl-role">B.Tech CSE — AI Specialization</div>
+            <div class="tl-org">Shoolini University, Solan · 8.62 CGPA</div>
+            <p>Pursuing AI specialization with an 8.62 CGPA. Coursework: Data Structures &amp; Algorithms, OOP (C++), Artificial Intelligence &amp; Machine Learning, Probability &amp; Statistical Inference.</p>
+          </div>
+        </div>
+        <div class="tl-entry" data-year="2025" data-idx="2">
+          <div class="tl-dot"></div>
+          <div class="tl-period">2025</div>
+          <div class="tl-card">
+            <div class="tl-role">Microsoft Azure Fundamentals (AZ‑900)</div>
+            <div class="tl-org">Microsoft Certified</div>
+            <p>Azure certified with hands‑on Azure AI Vision &amp; Azure AI Foundry — facial detection, OCR, and automated receipt/invoice data extraction.</p>
+          </div>
+        </div>
+        <div class="tl-entry" data-year="2026" data-idx="3">
+          <div class="tl-dot"></div>
+          <div class="tl-period">Ongoing</div>
+          <div class="tl-card">
+            <div class="tl-role">Academic Debating & Policy Analysis</div>
+            <div class="tl-org">Leadership & Extracurriculars</div>
+            <p>Represented arguments on Indian constitutional law and public policy. Active interests in strength training &amp; conditioning, B2B business strategy, and software engineering productivity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / FOOTER ===== -->
+  <section class="foot" id="contact">
+    <div class="foot-inner">
+      <div class="container">
+        <div class="foot-status"><span class="dot-green"></span> AVAILABLE FOR NEW OPPORTUNITIES</div>
+        <h2 class="foot-h2">
+          <span class="foot-white">Need something built?</span><br>
+          <span class="foot-muted">Let's make it happen.</span>
+        </h2>
+        <p class="foot-desc">I'm available for internships, freelance work, and open‑source collaboration — web applications, ML projects, and cloud solutions. Tell me what you need and I'll get back to you.</p>
+        <div class="foot-cta">
+          <a href="mailto:anirudh710b@gmail.com" class="btn-hire light">
+            Hire me <span class="btn-arrow light"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+          <a href="#work" class="btn-ghost light">See my work</a>
+        </div>
+        <div class="foot-cols">
+          <div class="foot-col">
+            <h4>WORK</h4>
+            <ul>
+              <li><a href="https://github.com/anirudh710b-hash/Weather-Dashboard" target="_blank">Weather Dashboard</a></li>
+              <li><a href="https://github.com/anirudh710b-hash/House-price" target="_blank">House Price ML</a></li>
+              <li><a href="https://github.com/anirudh710b-hash/ecommerce-capstone" target="_blank">E‑Commerce Capstone</a></li>
+              <li><a href="https://github.com/anirudh710b-hash/JavaScript-Logic-State-Management" target="_blank">JS State Mgmt</a></li>
+              <li><a href="https://github.com/anirudh710b-hash/Advanced-CSS3-Responsive-Architecture" target="_blank">CSS3 Architecture</a></li>
+              <li><a href="https://github.com/anirudh710b-hash/HTML5-Semantic-Structure-Accessibility-" target="_blank">HTML5 Accessibility</a></li>
+              <li><a href="https://github.com/anirudh710b-hash/merge-" target="_blank">Git Merge Guide</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h4>NAVIGATE</h4>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#work">My Work</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#story">My Story</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h4>CONNECT</h4>
+            <ul>
+              <li><a href="https://github.com/anirudh710b-hash" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/anirudh-kaushik-1ab80637b/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+              <li><a href="mailto:anirudh710b@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a></li>
+              <li><a href="tel:+919411229077"><i class="fa-solid fa-phone"></i> +91 94112 29077</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h4>STATUS</h4>
+            <ul>
+              <li>Available for opportunities</li>
+              <li>Ghaziabad / Solan, India</li>
+              <li id="footTime">Local time · 00:00</li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <p>© 2026 Anirudh Kaushik. Designed &amp; built by Anirudh.</p>
+          <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="back-top">Back to top <i class="fa-solid fa-arrow-up"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /site -->
+<script src="script.js"></script>
+</body>
+</html>
